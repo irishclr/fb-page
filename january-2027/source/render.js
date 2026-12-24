@@ -20,9 +20,8 @@ const posts={
 '01-inspiration-makabalik-bukas':`<div class="post dusk"><div class="grain"></div>${skyline}${brand('light')}<h1 class="quote">Hindi mo kailangang manalo araw-araw.<em>Kailangan mo lang makabalik bukas.</em></h1></div>`,
 '02-education-risk-management':`<div class="post paper">${brand()}<h1>10 sunod-sunod na talo. Buhay pa ba ang account mo?</h1><p class="sub">Parehong $1,000 ang simula. Magkaiba lang ang risk per trade.</p><div class="vs"><div class="good"><span>1% risk</span><strong>$904</strong><i>ang natira</i></div><div class="bad"><span>10% risk</span><strong>$349</strong><i>ang natira</i></div></div><div class="ex"><b>Paano kunin ang 1% sa EUR/USD</b><p>$1,000 × 1% = <b>$10 max na talo</b></p><p>20 pips ang stop loss = <b>0.05 lot</b></p></div><div class="note">Para sa edukasyon lang, hindi financial advice.</div></div>`,
 '03-education-break-and-retest':`<div class="post paper">${brand()}<h1>Break and retest</h1><p class="sub">Huwag habulin ang breakout. Hintaying bumalik ang presyo sa level, saka maghanap ng confirmation.</p><div class="ch">${chart}</div><div class="note">Halimbawang chart. Para sa edukasyon lang, hindi financial advice.</div></div>`};
-const F=(n,f,x='')=>`@font-face{font-family:${n};src:url(fonts/${f});${x}}`;
-const css=F('Pop','cherry-bomb-one-latin-400-normal.woff2','font-weight:400')+[500,600,700].map(w=>F('Mali',`mali-latin-${w}-normal.woff2`,'font-weight:'+w)).join('')+`
-*{box-sizing:border-box;margin:0;padding:0}body{font-family:Mali;font-weight:500;color:#b3155a}
+const css=require('./fonts.js')+`
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Body;font-weight:500;color:#b3155a}
 .post{width:1080px;height:1350px;position:relative;overflow:hidden}
 .grain{position:absolute;inset:0;opacity:.28;mix-blend-mode:soft-light;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='3'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
 .dawn{background:linear-gradient(170deg,#8fa9dc,#d5bfe0 38%,#f8c6bb 68%,#fbe0b4)}
@@ -36,15 +35,15 @@ const css=F('Pop','cherry-bomb-one-latin-400-normal.woff2','font-weight:400')+[5
 ul{list-style:none;margin-top:40px}li{font-size:43px;letter-spacing:-.01em;border:2.5px solid #d3d9e8;border-radius:22px;padding:21px 30px;margin-top:18px}li b{color:#3a6fb5;margin-right:26px}
 .time{font-size:31px;color:#6b6985;padding-bottom:34px;border-bottom:2px solid #8886a740}.acts{display:flex;justify-content:space-between;padding:32px 24px 0;color:#6b6985}
 .brand{display:flex;align-items:center;gap:20px;font-size:32px}.brand b{font-weight:600}.light{color:#fff}
-h1,h2{font-family:Pop;font-weight:400;text-wrap:balance}
+h1,h2{font-family:Head;font-weight:400;text-wrap:balance}
 .dusk .brand{position:absolute;left:72px;top:56px}.skyline{position:absolute;bottom:0;left:-8px}
-.quote{position:absolute;left:72px;right:72px;top:232px;color:#fff;font-size:98px;line-height:1.05}.quote em{display:block;margin-top:34px;color:#ffe169}
-.paper{background:#ffcfe2;padding:48px 64px}.paper h1{font-size:78px;line-height:1.05;margin-top:26px}.sub{font-size:35px;line-height:1.35;margin-top:18px;color:#8f1149}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}.vs div{border-radius:32px;padding:36px 40px}.vs span{font-size:38px;font-weight:600;display:block}.vs strong{font-family:Pop;font-weight:400;font-size:124px;line-height:1.1;margin-top:26px;display:block}.vs i{font-style:normal;font-size:34px}.good{background:#b3155a;color:#fff}.bad{background:#ffe169}
+.quote{position:absolute;left:72px;right:72px;top:232px;color:#fff;font-size:98px;line-height:1.05}.quote em{display:block;font-style:normal;margin-top:34px;color:#ffe169}
+.paper{background:#ffcfe2;padding:48px 64px}.paper h1{font-size:78px;line-height:1.05;margin-top:26px}.sub{text-wrap:balance;font-size:35px;line-height:1.35;margin-top:18px;color:#8f1149}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}.vs div{border-radius:32px;padding:36px 40px}.vs span{font-size:38px;font-weight:600;display:block}.vs strong{font-family:Head;font-weight:400;font-size:124px;line-height:1.1;margin-top:26px;display:block}.vs i{font-style:normal;font-size:34px}.good{background:#b3155a;color:#fff}.bad{background:#ffe169}
 .ex{margin-top:32px;font-size:38px;line-height:1.55}.ex>b{font-weight:600}.note{position:absolute;left:64px;bottom:44px;font-size:27px;color:#8f1149}
-.ch{margin-top:20px}.hand{font-family:Mali;font-weight:700;font-size:40px;fill:#b3155a}
+.ch{margin-top:20px}.hand{font-family:Body;font-weight:700;font-size:40px;fill:#b3155a}
 .photo{background:#ffcfe2}.slot{height:850px;position:relative;background:linear-gradient(170deg,#8fa9dc,#d5bfe0 45%,#f8c6bb);display:grid;place-items:center;font-size:40px;font-weight:500}.entry{padding:40px 64px}.date{font-family:Hand;font-size:66px;line-height:1;color:#b3155a}h2{font-size:68px;line-height:1.08;margin:12px 0 0}.photo .brand{position:absolute;bottom:48px;left:64px}`;
 module.exports={css,brand};
-if(require.main===module)(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:2});const tmp=path.join(__dirname,'.tmp.html'),out=path.join(__dirname,'../education-posts');fs.mkdirSync(out,{recursive:true});
+if(require.main===module)(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:2});const tmp=path.join(__dirname,'.tmp.html'),out=path.join(process.env.OUT||path.join(__dirname,'..'),'education-posts');fs.mkdirSync(out,{recursive:true});
 for(const[k,h]of Object.entries(posts)){fs.writeFileSync(tmp,`<!doctype html><meta charset=utf-8><style>${css}</style>${h}`);await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${out}/${k}.png`})}
 fs.unlinkSync(tmp);await b.close()})();
