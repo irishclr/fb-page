@@ -13,14 +13,33 @@ const P=[
 ['07-hindi-gumalaw',1305,'yellow',655,0,'Minsan, ang pinakamagandang galaw ay ang hindi gumalaw.'],
 ['08-green-man-o-red',2748,'pink',432,0,'Piliin ang mga taong kasama mo, green&nbsp;man&nbsp;o&nbsp;red ang araw.'],
 ['09-magpahinga-muna',2830,'pink',670,100,'Nandiyan pa ang market bukas. Magpahinga ka muna.'],
-['10-paghihintay',1387,'yellow',345,0,'Ang paghihintay, parte rin ng trade.']];
+['10-paghihintay',1387,'yellow',345,0,'Ang paghihintay, parte rin ng trade.'],
+['11-kalmadong-isip',1375,'yellow',385,0,'Kalmadong isip, mas malinaw na desisyon.'],
+['12-kumain-muna',3022,'pink',555,0,'Kumain muna bago mag-chart.'],
+['13-oras-kasama-sila',3025,'pink',680,0,'Hindi lang pera ang profit. Oras din kasama sila.'],
+['14-trade-you-missed',3040,'pink',525,0,'Don’t look back at the trade you missed.'],
+['15-hindi-na-katulad-ng-dati',9412,'pink',480,0,'Hindi pa consistent, pero hindi na katulad ng dati.'],
+['16-may-plan-dapat',3171,'yellow',900,100,'Hindi sapat ang swerte. Kailangan may plan.'],
+['17-protected-account',3948,'pink',282,0,'Ganito dapat ka-protected ang account mo.'],
+['18-slow-progress',4108,'pink',515,26,'Slow progress is still progress.'],
+['19-not-trading',4180,'pink',595,100,'Not trading is also a position.'],
+['20-check-yourself',5155,'yellow',485,53,'Check yourself before you check the chart.'],
+['21-helmet-ng-trader',5193,'pink',335,0,'Stop loss ang helmet ng trader.'],
+['22-enjoy-the-journey',5374,'pink',392,0,'Enjoy the journey, not just the profit.'],
+['23-alamin-ang-lalim',5447,'pink',495,26,'Alamin muna ang lalim bago sumisid.'],
+['24-bago-ang-summit',5626,'pink',402,58,'Bago ang summit, may mahabang lakad muna.'],
+['25-enjoy-the-view',5692,'pink',385,53,'Enjoy the view. Pinaghirapan mo ’yan.'],
+['26-same-rules',5777,'pink',478,53,'Bagong linggo, bagong setup. Same rules.']];
 const css=fonts+`*{box-sizing:border-box;margin:0;padding:0}.post{width:1080px;height:1350px;position:relative;overflow:hidden}
 .ph{position:absolute;width:100%;height:100%;object-fit:cover}
 h2{position:absolute;left:60px;right:60px;text-align:center;font-family:Head;font-weight:400;font-size:74px;line-height:1.12;text-wrap:balance;letter-spacing:-.02em!important}
 .yellow h2{color:#ffe45c;text-shadow:0 2px 5px #000b,0 0 26px #000b,0 0 60px #0008}
 .pink h2{color:#e6177a;-webkit-text-stroke:12px #fff;paint-order:stroke fill}
-.logo{position:absolute;width:150px;height:150px;left:48px;bottom:48px}.p2071 .logo{bottom:auto;top:48px}.p1978 .logo{left:auto;right:48px;bottom:auto;top:48px}`;
+.by{position:absolute;left:44px;bottom:44px;display:flex;align-items:center;gap:18px;font-family:Body;font-weight:700;font-size:36px}.by img{width:140px;height:140px}
+.yellow .by{color:#ffe45c;text-shadow:0 2px 5px #000b,0 0 22px #000b}.pink .by span{color:#e6177a;-webkit-text-stroke:8px #fff;paint-order:stroke fill}
+.p3171 .by span{color:#e6177a;text-shadow:none;-webkit-text-stroke:8px #fff;paint-order:stroke fill}
+.p2071 .by,.p1978 .by,.p3171 .by{bottom:auto;top:44px}`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:2}),tmp=path.join(__dirname,'.tmp.html'),out=path.join(process.env.OUT||path.join(__dirname,'..'),'photo-posts');fs.mkdirSync(out,{recursive:true});
-for(const[n,ph,c,b2,y,h]of P){fs.writeFileSync(tmp,`<!doctype html><meta charset=utf-8><style>${css}</style><div class="post ${c} p${ph}"><img class="ph" src="file://${dir}/${ph}.jpg" style="object-position:50% ${y}%"><h2 style="bottom:${1350-b2}px">${h}</h2><img class="logo" src="file://${__dirname}/logo.png"></div>`);
+for(const[n,ph,c,b2,y,h]of P){fs.writeFileSync(tmp,`<!doctype html><meta charset=utf-8><style>${css}</style><div class="post ${c} p${ph}"><img class="ph" src="file://${dir}/${ph}.jpg" style="object-position:50% ${y}%"><h2 style="bottom:${1350-b2}px">${h}</h2><div class="by"><img src="file://${__dirname}/logo.png"><span>Life Diaries of a Trader</span></div></div>`);
 await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${out}/${n}.jpg`,type:'jpeg',quality:92})}
 fs.unlinkSync(tmp);await b.close()})();
