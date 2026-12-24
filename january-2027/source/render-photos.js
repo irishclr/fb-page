@@ -1,22 +1,27 @@
 // node render-photos.js <folder of original photos named 1055.jpg ...>  ->  ../photo-posts
+// Full photo, plain text on top, small logo. No panels.
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
-const {css,brand}=require('./render.js');const dir=path.resolve(process.argv[2]);
-// [output name, photo, layout, vertical crop %, tag, headline]
+const fonts=require('./fonts.js'),dir=path.resolve(process.argv[2]);
+// [output name, photo, text position (top|bottom), text colour (light|dark), vertical crop %, text]
 const P=[
-['01-panalo-wala-sa-chart',1055,'split',61,'balance','Hindi lahat ng panalo, nasa chart.'],
-['02-hindi-lahat-bibilhin',1679,'split',49,'discipline','Hindi lahat ng maganda, kailangang bilhin. Ganoon din sa setups.'],
-['03-isang-plan',2071,'split',49,'trading plan','Maraming direksyon. Isang plan lang ang susundin.'],
-['04-ice-cream-day',1978,'sky',0,'','May mga araw na ice cream lang ang plan.'],
-['05-mag-zoom-out',2145,'split',98,'higher timeframe','Mag-zoom out muna bago mag-entry.'],
-['06-sumabay-sa-agos',2172,'split',88,'trend','Hindi mo kailangang labanan ang agos. Ganoon din sa trend.'],
-['07-hindi-gumalaw',1305,'split',92,'patience','Minsan, ang pinakamagandang galaw ay ang hindi gumalaw.'],
-['08-green-man-o-red',2748,'split',55,'support system','Piliin ang mga taong kasama mo, green man o red ang araw.'],
-['09-magpahinga-muna',2830,'sky',100,'rest day','Nandiyan pa ang market bukas. Magpahinga ka muna.'],
-['10-paghihintay',1387,'split',49,'patience','Ang paghihintay, parte rin ng trade.']];
-const extra=`.ph{position:absolute;left:0;top:0;width:100%;object-fit:cover}.photo.y{background:#ffe27d}.photo.h{background:#ef3f88;color:#fff}.photo.h .date{color:#ffe169}.date{font-family:Body;font-weight:700;font-size:38px;line-height:1.3}.photo .brand b{display:none}.split .brand{left:auto!important;right:36px;top:776px;bottom:auto!important}.split .ph{height:880px}.split .entry{position:absolute;top:880px;left:0;right:0;bottom:0;padding:0 64px 0;display:flex;flex-direction:column;justify-content:center}.split .date{padding-right:220px}.split h2{font-size:68px;line-height:1.08;margin-top:10px}
-.sky .ph{height:100%}.photo.sky{color:#b3155a}.photo.sky .date{color:#b3155a}.photo.sky .brand{top:44px;bottom:auto;left:56px}.sky .txt{position:absolute;left:64px;right:64px;top:270px}.sky h2{font-size:88px;line-height:1.03}.photo.p1978 .brand{top:36px;left:40px}.p1978 .txt{top:64px;left:280px}.p1978 h2{font-size:62px;width:560px}`;
+['01-panalo-wala-sa-chart',1055,'top','light',0,'Hindi lahat ng panalo, nasa chart.'],
+['02-hindi-lahat-bibilhin',1679,'top','light',0,'Hindi lahat ng maganda, kailangang bilhin. Ganoon din sa setups.'],
+['03-isang-plan',2071,'bottom','light',50,'Maraming direksyon. Isang plan lang ang susundin.'],
+['04-ice-cream-day',1978,'top','dark',0,'May mga araw na ice cream lang ang plan.'],
+['05-mag-zoom-out',2145,'top','light',100,'Mag-zoom out muna bago mag-entry.'],
+['06-sumabay-sa-agos',2172,'top','light',50,'Hindi mo kailangang labanan ang agos. Ganoon din sa trend.'],
+['07-hindi-gumalaw',1305,'top','light',0,'Minsan, ang pinakamagandang galaw ay ang hindi gumalaw.'],
+['08-green-man-o-red',2748,'top','light',0,'Piliin ang mga taong kasama mo, green&nbsp;man&nbsp;o&nbsp;red ang araw.'],
+['09-magpahinga-muna',2830,'top','dark',100,'Nandiyan pa ang market bukas. Magpahinga ka muna.'],
+['10-paghihintay',1387,'top','light',0,'Ang paghihintay, parte rin ng trade.']];
+const css=fonts+`*{box-sizing:border-box;margin:0;padding:0}.post{width:1080px;height:1350px;position:relative;overflow:hidden}
+.ph{position:absolute;width:100%;height:100%;object-fit:cover}.shade{position:absolute;left:0;right:0;height:620px}
+.top .shade{top:0;background:linear-gradient(#000a,#0007 45%,#0000)}.bottom .shade{bottom:0;height:400px;background:linear-gradient(#0000,#0008 50%,#000b)}.dark .shade{display:none}
+h2{position:absolute;left:64px;right:64px;font-family:Head;font-weight:400;font-size:72px;line-height:1.12;text-wrap:balance}
+.top h2{top:64px}.bottom h2{bottom:64px}.light h2{color:#fff}.dark h2{color:#b3155a}
+.logo{position:absolute;width:150px;height:150px;left:48px;bottom:48px}.bottom .logo{bottom:auto;top:48px}
+.p1978 .logo{left:auto;right:48px;top:48px}.p1978 h2{top:56px;font-size:66px;width:700px}`;
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350},deviceScaleFactor:2}),tmp=path.join(__dirname,'.tmp.html'),out=path.join(process.env.OUT||path.join(__dirname,'..'),'photo-posts');fs.mkdirSync(out,{recursive:true});
-for(const[n,ph,l,y,t,h]of P){const img=`<img class="ph" src="file://${dir}/${ph}.jpg" style="object-position:50% ${y}%">`,tx=`${t?`<div class="date">${t}</div>`:''}<h2>${h}</h2>`;
-fs.writeFileSync(tmp,`<!doctype html><meta charset=utf-8><style>${css}${extra}</style><div class="post photo ${l} p${ph} ${["p","y","h"][P.findIndex(q=>q[0]==n)%3]}">${img}${l=='split'?`<div class="entry">${tx}</div>`:`<div class="txt">${tx}</div>`}${brand().replace(/150/g,'210')}</div>`);
+for(const[n,ph,pos,c,y,h]of P){fs.writeFileSync(tmp,`<!doctype html><meta charset=utf-8><style>${css}</style><div class="post ${pos} ${c} p${ph}"><img class="ph" src="file://${dir}/${ph}.jpg" style="object-position:50% ${y}%"><div class="shade"></div><h2>${h}</h2><img class="logo" src="file://${__dirname}/logo.png"></div>`);
 await p.goto('file://'+tmp);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`${out}/${n}.jpg`,type:'jpeg',quality:92})}
 fs.unlinkSync(tmp);await b.close()})();
