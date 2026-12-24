@@ -1,6 +1,14 @@
 # January 2027 posts (Philippine time)
 
-36 posts. Draft pa lang ang mga petsa at oras. I-copy ang buong caption, kasama ang brand name sa dulo.
+52 posts. Draft pa lang ang mga petsa at oras. I-copy ang buong caption, kasama ang brand name sa dulo.
+
+## Enero 1 (Fri), 12:00 PM
+
+Image: `photo-posts/36-starts-here`
+
+Beginner man o nagsisimula ulit, welcome ka dito. Trading psychology, risk management at mga totoong kwento sa likod ng charts. Ano ang gusto mong matutunan this year?
+
+Life Diaries of a Trader
 
 ## Enero 1 (Fri), 7:00 PM
 
@@ -18,11 +26,27 @@ Sarado ang forex market kapag weekend, kaya okay lang magpahinga. Ano ang plan m
 
 Life Diaries of a Trader
 
+## Enero 3 (Sun), 12:00 PM
+
+Image: `photo-posts/30-small-wins`
+
+Hindi kailangang malaki ang profit para mag-celebrate. Nasunod mo ang plan? Panalo na ’yon. Ano ang small win mo this week?
+
+Life Diaries of a Trader
+
 ## Enero 3 (Sun), 7:00 PM
 
 Image: `photo-posts/13-oras-kasama-sila`
 
 Oo, gusto nating kumita. Pero ang goal, magkaroon din ng mas maraming oras para sa mga taong mahalaga. Para kanino ka nagte-trade?
+
+Life Diaries of a Trader
+
+## Enero 4 (Mon), 12:00 PM
+
+Image: `photo-posts/29-coffee-first`
+
+Huwag magmadaling pumasok dahil lang gumalaw ang candle. Hintayin ang confirmation, habang mainit pa ang kape. Coffee or tea habang nagcha-chart?
 
 Life Diaries of a Trader
 
@@ -50,6 +74,14 @@ Bago mag-entry: nasaan ang entry, stop loss at target mo? May written trading pl
 
 Life Diaries of a Trader
 
+## Enero 6 (Wed), 12:00 PM
+
+Image: `photo-posts/27-step-by-step`
+
+Walang shortcut paakyat. Basics muna, tapos demo, tapos maliit na risk, saka dahan-dahang growth. Nasaang step ka na ngayon?
+
+Life Diaries of a Trader
+
 ## Enero 6 (Wed), 7:00 PM
 
 Image: `text-posts/04-tip-stop-loss`
@@ -58,11 +90,27 @@ Kapag inilayo mo ang stop loss, lumalaki rin ang puwedeng mawala. I-save bilang 
 
 Life Diaries of a Trader
 
+## Enero 7 (Thu), 12:00 PM
+
+Image: `photo-posts/37-pumili-ng-isa`
+
+Hindi mo kailangang bantayan lahat. Mas madaling matutunan ang galaw ng isa o dalawang pairs kaysa sampu. Ano ang favorite pair mo at bakit?
+
+Life Diaries of a Trader
+
 ## Enero 7 (Thu), 7:00 PM
 
 Image: `photo-posts/05-mag-zoom-out`
 
 Tingnan muna ang mas mataas na timeframe bago bumaba sa entry. Anong timeframe ang una mong binubuksan?
+
+Life Diaries of a Trader
+
+## Enero 8 (Fri), 12:00 PM
+
+Image: `photo-posts/28-huwag-all-in`
+
+Tingnan mo ang tray, may tamang portion ang bawat isa. Ganoon din sa risk: maliit na bahagi lang ng account sa bawat trade. Ilang percent ang risk mo per trade?
 
 Life Diaries of a Trader
 
@@ -79,6 +127,14 @@ Life Diaries of a Trader
 Image: `photo-posts/01-panalo-wala-sa-chart`
 
 Ano ang isang panalo mo this week na walang kinalaman sa trading?
+
+Life Diaries of a Trader
+
+## Enero 10 (Sun), 12:00 PM
+
+Image: `photo-posts/34-peace-of-mind`
+
+Kung hindi ka na makatulog dahil sa open trade, baka masyadong malaki ang risk mo. Choose a lot size that lets you sleep. Agree?
 
 Life Diaries of a Trader
 
@@ -106,6 +162,14 @@ Risk lang ang kaya mong mawala. Mas malinaw ang isip kapag hindi kinakabahan sa 
 
 Life Diaries of a Trader
 
+## Enero 12 (Tue), 12:00 PM
+
+Image: `photo-posts/38-know-your-exit`
+
+Bago buksan ang pinto, alamin muna kung saan ka lalabas. Nakaset ba ang stop loss at take profit mo bago ka mag-entry?
+
+Life Diaries of a Trader
+
 ## Enero 12 (Tue), 7:00 PM
 
 Image: `photo-posts/06-sumabay-sa-agos`
@@ -130,11 +194,27 @@ Kwento mo sa comments. Babasahin namin.
 
 Life Diaries of a Trader
 
+## Enero 14 (Thu), 12:00 PM
+
+Image: `photo-posts/39-pag-aralan-ang-past`
+
+Museum ng trader ang trading journal. Nandoon ang lahat ng panalo, talo at paulit-ulit na pagkakamali. Kailan mo huling binalikan ang journal mo?
+
+Life Diaries of a Trader
+
 ## Enero 14 (Thu), 7:00 PM
 
 Image: `photo-posts/02-hindi-lahat-bibilhin`
 
 Maganda ang chart, pero pasok ba sa rules mo? Kung hindi, lampasan muna.
+
+Life Diaries of a Trader
+
+## Enero 15 (Fri), 12:00 PM
+
+Image: `photo-posts/40-let-it-cook`
+
+May entry, stop loss at target na? Hayaan mo munang maluto. Ang sobrang pakikialam, madalas emosyon na, hindi na plan. Guilty ka ba rito?
 
 Life Diaries of a Trader
 
@@ -162,6 +242,14 @@ May green days, may red days, at may mga araw na natututo lang. Lahat ’yan par
 
 Life Diaries of a Trader
 
+## Enero 18 (Mon), 12:00 PM
+
+Image: `photo-posts/41-show-up`
+
+Ang signal, pang-isang trade lang. Ang natutunan mo, dala mo sa bawat trade. Ano ang topic na gusto mong aralin this week?
+
+Life Diaries of a Trader
+
 ## Enero 18 (Mon), 7:00 PM
 
 Image: `text-posts/03-quote-soft-heart`
@@ -186,11 +274,27 @@ Ano ang ginagawa mo habang naghihintay ng setup?
 
 Life Diaries of a Trader
 
+## Enero 20 (Wed), 12:00 PM
+
+Image: `photo-posts/31-start-again`
+
+Masakit, pero hindi doon nagtatapos ang kwento. Huminga muna, i-review ang nangyari, bumalik sa demo, at magsimula ulit gamit lang ang perang kaya mong mawala. Ano ang pinakamalaking lesson na natutunan mo sa talo?
+
+Life Diaries of a Trader
+
 ## Enero 20 (Wed), 7:00 PM
 
 Image: `text-posts/06-honest-revenge-trade`
 
 Zero, isa, o ayaw mo nang bilangin? Comment mo, walang judgment.
+
+Life Diaries of a Trader
+
+## Enero 21 (Thu), 12:00 PM
+
+Image: `photo-posts/35-preparation`
+
+Hindi galing sa hula ang confidence. Galing ito sa backtest, journal at malinaw na rules. Paano ka naghahanda bago ang trading session mo?
 
 Life Diaries of a Trader
 
@@ -226,6 +330,14 @@ I-tag ang mga taong nandiyan sa green days at sa red days.
 
 Life Diaries of a Trader
 
+## Enero 24 (Sun), 12:00 PM
+
+Image: `photo-posts/33-huwag-ikumpara`
+
+Iba ang simula nila, iba ang capital, iba ang oras. Ang tanging dapat mong talunin ay ang trader na ikaw kahapon. Ano ang mas magaling ka na ngayon kumpara dati?
+
+Life Diaries of a Trader
+
 ## Enero 24 (Sun), 7:00 PM
 
 Image: `photo-posts/12-kumain-muna`
@@ -258,6 +370,14 @@ Nakaka-FOMO kapag tumakbo ang presyo nang wala ka. Pero ang trade na na-miss mo,
 
 Life Diaries of a Trader
 
+## Enero 28 (Thu), 12:00 PM
+
+Image: `photo-posts/42-stay-grounded`
+
+Huwag lumaki ang ulo kapag green, huwag gumuho kapag red. Same rules, same risk, kahit ano ang resulta kahapon. Alin ang mas mahirap para sa’yo: after a win or after a loss?
+
+Life Diaries of a Trader
+
 ## Enero 28 (Thu), 7:00 PM
 
 Image: `photo-posts/20-check-yourself`
@@ -279,6 +399,14 @@ Life Diaries of a Trader
 Image: `photo-posts/24-bago-ang-summit`
 
 Gusto ng lahat ang view sa taas, pero hindi laging napo-post ang hirap ng pag-akyat. Backtest, journal, repeat. Ano ang pinakamahirap na part ng journey mo so far?
+
+Life Diaries of a Trader
+
+## Enero 31 (Sun), 12:00 PM
+
+Image: `photo-posts/32-hindi-minadali`
+
+Pagod, pawis at maraming pahinga sa daan, pero nakarating din. Ganyan din ang trading journey. Ano ang goal mo as a trader sa February?
 
 Life Diaries of a Trader
 

@@ -29,7 +29,23 @@ const P=[
 ['23-alamin-ang-lalim',5447,'pink',495,26,'Alamin muna ang lalim bago sumisid.'],
 ['24-bago-ang-summit',5626,'pink',402,58,'Bago ang summit, may mahabang lakad muna.'],
 ['25-enjoy-the-view',5692,'pink',385,53,'Enjoy the view. Pinaghirapan mo ’yan.'],
-['26-same-rules',5777,'pink',478,53,'Bagong linggo, bagong setup. Same rules.']];
+['26-same-rules',5777,'pink',478,53,'Bagong linggo, bagong setup. Same rules.'],
+['27-step-by-step',5076,'pink',700,52.8,'Hindi escalator ang trading. Step by step talaga.'],
+['28-huwag-all-in',5150,'yellow',410,66.9,'All in sa isang trade? Huwag.'],
+['29-coffee-first',5151,'yellow',465,70.4,'Coffee first, confirmation next, then entry.'],
+['30-small-wins',9001,'yellow',480,52.8,'Small wins count. Celebrate natin ’yan.'],
+['31-start-again',5865,'pink',330,35.2,'Even after a blown account, you can start again.'],
+['32-hindi-minadali',5911,'pink',480,77.5,'Nakarating din. Hindi minadali.'],
+['33-huwag-ikumpara',6007,'pink',580,79.2,'Huwag ikumpara ang journey mo sa iba.'],
+['34-peace-of-mind',9002,'pink',640,100,'Peace of mind is also a profit.'],
+['35-preparation',6197,'pink',520,79.2,'Confidence comes from preparation.'],
+['36-starts-here',9003,'pink',285,35.2,'Your trading journey starts here.'],
+['37-pumili-ng-isa',6952,'yellow',495,79.2,'Maraming pairs. Pumili muna ng isa.'],
+['38-know-your-exit',7915,'pink',500,75.7,'Know your exit before you enter.'],
+['39-pag-aralan-ang-past',7978,'yellow',470,79.2,'Pag-aralan ang past bago ang next trade.'],
+['40-let-it-cook',8675,'pink',555,61.6,'Let it cook. Huwag pakialaman ang trade.'],
+['41-show-up',8771,'pink',395,75.7,'Show up for the lesson, not just the signals.'],
+['42-stay-grounded',9801,'yellow',475,52.8,'Stay grounded, win or lose.']];
 const css=fonts+`*{box-sizing:border-box;margin:0;padding:0}.post{width:1080px;height:1350px;position:relative;overflow:hidden}
 .ph{position:absolute;width:100%;height:100%;object-fit:cover}
 h2{position:absolute;left:60px;right:60px;text-align:center;font-family:Head;font-weight:400;font-size:74px;line-height:1.12;text-wrap:balance;letter-spacing:-.02em!important}
